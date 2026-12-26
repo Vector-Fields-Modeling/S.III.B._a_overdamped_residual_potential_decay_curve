@@ -1,6 +1,6 @@
 # Overdamped Residual Potential Decay Curve Simulation
 
-This module provides an analytical simulation of the post-trigger voltage dissipation across **electrostatic switch electrodes** protected by a **cold-cathode thyratron crowbar circuit** starting from a \(50\text{ kV}\) breakdown threshold. It characterizes the non-oscillatory exponential relaxation governed by a high-impedance current-limiting resistor and residual system capacitance, eliminating high-current harmonic ringing.
+This module provides an analytical simulation of the post-trigger voltage dissipation across **electrostatic switch electrodes** protected by a **cold-cathode thyratron crowbar circuit** starting from a $50\text{ kV}$ breakdown threshold. It characterizes the non-oscillatory exponential relaxation governed by a high-impedance current-limiting resistor and residual system capacitance, eliminating high-current harmonic ringing.
 
 ## 📊 Visual Output
 
