@@ -7,7 +7,7 @@ This module provides an analytical simulation of the post-trigger voltage dissip
 The script generates a publication-ready 2D waveform figure capturing the post-discharge electrode dynamics:
 
 * **Residual Potential Decay Curve:** Plots the pure exponential voltage relaxation $\(V(t)\)$ across the switch gap during a $\(6\text{ ms}\)$ post-trigger interval.
-* **Singular Time-Constant Markers:** Highlights key attenuation milestones at $t = 1\text{ ms} \(1\tau\), \(18.39\text{ kV}\)$, $t = 3\text{ ms} \(3\tau\), \(2.49\text{ kV}\)$, and $t = 5\text{ ms} \(5\tau\), \(0.34\text{ kV}\)$, alongside dashed reference guide lines for the primary characteristic time constant.
+* **Singular Time-Constant Markers:** Highlights key attenuation milestones at $t = 1\text{ ms}$ $\(1\tau\), \(18.39\text{ kV}\)$, $t = 3\text{ ms}$ $\(3\tau\), \(2.49\text{ kV}\)$, and $t = 5\text{ ms}$ $\(5\tau\), \(0.34\text{ kV}\)$, alongside dashed reference guide lines for the primary characteristic time constant.
 
 ## 🛠️ Technical Details & Specifications
 
