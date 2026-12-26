@@ -11,7 +11,7 @@ The script generates a publication-ready 2D waveform figure capturing the post-d
 
 ## 🛠️ Technical Details & Specifications
 
-* **Analytical Formulation:** Solves the closed-form overdamped RC decay equation $\[V(t) = V_0 \cdot e^{-t/\tau}\]$ using initial electrode potential $\(V_0 = 50.0\text{ kV}\)$, massive safety current-limiting resistance $\(R_2 = 100.0\text{ M}\Omega\)$, and residual system capacitance without Leyden jars $\(C_2 = 10.0\text{ pF}\)$, yielding a characteristic time constant $\(\tau = R_2 C_2 = 1.0\text{ ms}\)$.
+* **Analytical Formulation:** Solves the closed-form overdamped RC decay equation $V(t) = V_0 \cdot e^{-t/\tau}$ using initial electrode potential $\(V_0 = 50.0\text{ kV}\)$, massive safety current-limiting resistance $\(R_2 = 100.0\text{ M}\Omega\)$, and residual system capacitance without Leyden jars $\(C_2 = 10.0\text{ pF}\)$, yielding a characteristic time constant $\(\tau = R_2 C_2 = 1.0\text{ ms}\)$.
 * **Core Dependencies:** `numpy`, `matplotlib`.
 * **Execution Paradigm:** Evaluates the continuous exponential decay across a uniform 1000-sample temporal array for smooth high-resolution rendering.
 
